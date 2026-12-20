@@ -23,7 +23,7 @@
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <a href="#experience" class="skip-link">경력으로 바로 가기</a>
+  <a href="#top" class="skip-link">본문으로 바로 가기</a>
 
   <header class="topbar" id="topbar">
     <div class="wrap topbar-inner">
@@ -51,8 +51,8 @@
         </p>
         <ul class="intro-links">
           <li><a href="mailto:dev.kyumin@gmail.com">dev.kyumin@gmail.com</a></li>
-          <li><a href="https://github.com/dkyuuum" target="_blank" rel="noopener">GitHub ↗</a></li>
-          <li><a href="https://dkyxxxm.tistory.com/" target="_blank" rel="noopener">블로그 ↗</a></li>
+          <li><a href="https://github.com/dkyuuum" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span><span class="sr-only">(새 창)</span></a></li>
+          <li><a href="https://dkyxxxm.tistory.com/" target="_blank" rel="noopener">블로그 <span aria-hidden="true">↗</span><span class="sr-only">(새 창)</span></a></li>
         </ul>
       </div>
       <img class="intro-photo" src="img/profile.jpg" alt="박규민 프로필 사진" width="600" height="800" />
@@ -73,17 +73,17 @@
           <li>
             <b>원인 계층부터 분리</b>
             <p>기술자료 조회 3초+ 지연 → 쿼리·인덱스·조회 범위·렌더링으로 원인 분리 → 페이징·인덱스·join 정리로 1초</p>
-            <a href="#p-pdm">PDM 시스템 ↓</a>
+            <a href="#p-pdm">PDM 시스템 <span aria-hidden="true">↓</span></a>
           </li>
           <li>
             <b>개선 수치부터 재검증</b>
             <p>오차 급감 결과 재비교 → 어려운 데이터가 평가에서 빠진 착시 확인</p>
-            <a href="#p-sleep-model">수면 추정 모델 ↓</a>
+            <a href="#p-sleep-model">수면 추정 모델 <span aria-hidden="true">↓</span></a>
           </li>
           <li>
             <b>되돌릴 수 있는 운영</b>
             <p>복사본 이식 → 응답 diff 비교 후 전환, 발송은 <span class="nw">dry-run</span> · 삭제는 <span class="nw">soft-delete</span> 기본 적용</p>
-            <a href="#p-research-web">운영 웹 서비스 ↓</a>
+            <a href="#p-research-web">운영 웹 서비스 <span aria-hidden="true">↓</span></a>
           </li>
         </ol>
       </div>
@@ -111,9 +111,9 @@
               <li><b>무중단 이전</b><span>운영과 분리된 복사본에서 기능 단위 이식, 동일 요청의 Node·Spring 응답 diff 비교 후 전환</span></li>
             </ul>
             <p class="chips"><i>Vue 3</i><i>Spring Boot</i><i>Node.js</i><i>Vercel Functions</i><i>MySQL (AWS RDS)</i><i>Google Sheets API</i></p>
-            <details class="more"><summary>자세히 보기</summary>
+            <details class="more"><summary>자세히 보기<span class="sr-only"> (연구 참여자 운영 웹 서비스)</span></summary>
               <div class="ts">
-                <div class="ts-card"><b>1주 안의 오픈</b><dl><dt>상황</dt><dd>기획·디자인·개발·운영을 혼자 맡아 1주 안에 오픈</dd><dt>접근</dt><dd>첫 주 필수 기능만 선별해 먼저 오픈, 서버 구축 대신 Vercel 서버리스로 배포, 운영진과 우선순위 협의</dd><dt>결과</dt><dd>1주 내 오픈 → 문의·메시지 발송 등 기능 추가·고도화, 참여자·코치·관리자가 매일 사용하는 서비스로 운영 중</dd></dl></div>
+                <div class="ts-card"><b>1주 오픈을 위한 범위 조정</b><dl><dt>상황</dt><dd>기획·디자인·개발·운영을 혼자 맡아 1주 안에 서비스 오픈 필요</dd><dt>접근</dt><dd>첫 주 필수 기능만 선별해 먼저 오픈, 서버 구축 대신 Vercel 서버리스로 배포, 운영진과 우선순위 협의</dd><dt>결과</dt><dd>1주 내 오픈 → 문의·메시지 발송 등 기능 추가·고도화, 참여자·코치·관리자가 매일 사용하는 서비스로 운영 중</dd></dl></div>
                 <div class="ts-card"><b>운영 중 서버 이전</b><dl><dt>문제</dt><dd>매일 실사용자가 있는 서비스를 Node → Spring Boot로 이전해야 함</dd><dt>해결</dt><dd>운영과 분리된 복사본에서 API 기능 단위 이식 → 같은 요청의 Node·Spring 응답 diff 비교 → 일치 확인된 기능부터 전환</dd><dt>결과</dt><dd>서비스 중단 없이 전환</dd></dl></div>
               </div>
               <ul class="more-list">
@@ -135,12 +135,12 @@
               <li><b>무인 운영</b><span>포트 자동 재연결, 실패 재전송, 경로별 장애 코드, 단계별 장애 로그 집계</span></li>
             </ul>
             <p class="chips"><i>Python</i><i>Raspberry Pi</i><i>UART</i><i>RS232</i><i>OCR</i><i>systemd</i><i>Linux</i></p>
-            <details class="more"><summary>자세히 보기</summary>
+            <details class="more"><summary>자세히 보기<span class="sr-only"> (제조 설비 데이터 수집 장치)</span></summary>
               <div class="ts">
                 <div class="ts-card"><b>OCR 소수점 오인식</b><dl><dt>문제</dt><dd>OCR 정확도 개선 후에도 온도 값 소수점 오인식 잔존</dd><dt>해결</dt><dd>온도는 설비 통신(UART) 데이터로 대체, 카메라는 카운터·화면 판별만 전담</dd></dl></div>
                 <div class="ts-card"><b>생산–계량 데이터 매칭</b><dl><dt>문제</dt><dd>시간 기준으로 생산·계량 데이터 매칭 불가</dd><dt>원인</dt><dd>생산과 계량 사이 지연이 일정하지 않음</dd><dt>해결</dt><dd>제품이 순서대로 내려오는 공정 특성 근거로 n번째 계량을 n번째 생산과 매칭</dd></dl></div>
               </div>
-              <p class="flowline"><span>설비 통신(UART) · 설비 화면(카메라 OCR) · 계량기(RS232)</span><i>→</i><span class="em">수집 장치 — 병합·재연결·재전송</span><i>→</i><span>서버·분석(협력 팀)</span></p>
+              <p class="flowline"><span>설비 통신(UART) · 설비 화면(카메라 OCR) · 계량기(RS232)</span><i aria-hidden="true">→</i><span class="em">수집 장치 — 병합·재연결·재전송</span><i aria-hidden="true">→</i><span>서버·분석(협력 팀)</span></p>
               <ul class="more-list">
                 <li>장비 장애 단계별 로그 집계로 원인 데이터 기반 확인</li>
               </ul>
@@ -157,12 +157,12 @@
               <li><b>테스트셋 1회 평가</b><span>모델 확정 후 테스트 데이터 1회 평가로 과적합된 수치 방지</span></li>
             </ul>
             <p class="chips"><i>Python</i><i>PostgreSQL</i><i>scikit-learn</i><i>PyTorch</i><i>교차검증</i><i>bootstrap</i><i>C</i></p>
-            <details class="more"><summary>자세히 보기</summary>
+            <details class="more"><summary>자세히 보기<span class="sr-only"> (웨어러블 데이터 수면 추정 모델)</span></summary>
               <div class="ts">
                 <div class="ts-card"><b>개선 수치의 착시</b><dl><dt>문제</dt><dd>라벨 정리 후 오차가 크게 감소</dd><dt>원인</dt><dd>어려운 데이터가 평가에서 빠진 착시</dd><dt>해결</dt><dd>같은 데이터끼리 다시 비교</dd><dt>결과</dt><dd>실제 차이 거의 없음 확인</dd></dl></div>
                 <div class="ts-card"><b>잘못된 정답 라벨</b><dl><dt>문제</dt><dd>정답 라벨 자체의 신뢰성 문제</dd><dt>해결</dt><dd>다중 기준 라벨 감사 도구 개발, 모델 입력과 무관한 기준만 적용해 오류 라벨 제거</dd></dl></div>
               </div>
-              <p class="flowline"><span>원본 JSON</span><i>→</i><span>PostgreSQL</span><i>→</i><span>심박·걸음 특징 추출</span><i>→</i><span>트리 모델 vs CNN·TCN</span><i>→</i><span class="em">피험자 단위 분리 검증</span></p>
+              <p class="flowline"><span>원본 JSON</span><i aria-hidden="true">→</i><span>PostgreSQL</span><i aria-hidden="true">→</i><span>심박·걸음 특징 추출</span><i aria-hidden="true">→</i><span>트리 모델 vs CNN·TCN</span><i aria-hidden="true">→</i><span class="em">피험자 단위 분리 검증</span></p>
               <ul class="more-list">
                 <li>심박·걸음 데이터 기반 수면 시각 추정 데이터 파이프라인 및 모델 개발·검증</li>
                 <li>공개 데이터셋으로 측정 빈도 감소 시 지표별 유지·하락 분석 (배터리–정확도 트레이드오프)</li>
@@ -180,14 +180,14 @@
               <li><b>작업자 / 개발자 앱 분리</b><span>product flavor로 APK 분리, core·feature 모듈화, 장갑 낀 손 고려한 작업자 화면</span></li>
             </ul>
             <p class="chips"><i>Kotlin</i><i>Jetpack Compose</i><i>Hilt</i><i>MediaCodec</i><i>RTMP</i><i>Wi-Fi Direct</i><i>Bluetooth</i><i>JUnit</i></p>
-            <details class="more"><summary>자세히 보기</summary>
+            <details class="more"><summary>자세히 보기<span class="sr-only"> (스마트 글래스 현장 피드백 앱)</span></summary>
               <div class="ts">
                 <div class="ts-card"><b>움직일 때만 영상 깨짐</b><dl><dt>문제</dt><dd>정지 화면은 정상, 움직일 때만 영상이 블록처럼 깨짐</dd><dt>원인</dt><dd>P-프레임이 디코더에 두 번 입력 → 움직임 변화량이 두 배로 누적</dd><dt>해결</dt><dd>디코더 입력 경로를 한 곳으로 정리, 프레임 손실 시 다음 키프레임까지 P-프레임 건너뛰고 키프레임 요청</dd></dl></div>
                 <div class="ts-card"><b>글래스에 TTS 엔진 없음</b><dl><dt>문제</dt><dd>피드백을 글래스 스피커로 들려줘야 하지만 글래스에 TTS 엔진 없음 (진단 표시로 확인)</dd><dt>검토</dt><dd>① 폰 합성 → 글래스 재생 ② 서버 클라우드 TTS ③ 폰 스피커 재생</dd><dt>해결</dt><dd>추가 비용·서버 변경 없는 ① 선택, Wi-Fi 제어 연결 우선 · 없으면 Bluetooth로 조각 전송</dd><dt>검증</dt><dd>재연결로 같은 피드백이 다시 와도 1회만 재생, 조각 누락·순서 섞임 시 이전 조립 폐기 테스트</dd></dl></div>
                 <div class="ts-card"><b>작업자 앱에 개발 기능 노출</b><dl><dt>문제</dt><dd>미리보기·송출·진단 등 개발 기능과 작업자 기능이 한 앱에 섞임</dd><dt>검토</dt><dd>앱 하나 + 숨은 개발자 모드 vs APK 분리</dd><dt>해결</dt><dd>product flavor로 작업자·개발자 APK 분리 → 작업자 앱엔 개발 화면 코드 자체가 없음, 안경 연결 시 서버 송출 자동 시작</dd></dl></div>
               </div>
-              <p class="flowline"><span>글래스 카메라·마이크</span><i>→</i><span>Wi-Fi Direct</span><i>→</i><span class="em">폰 — 미리보기 · MP4 녹화 · RTMP 서버 전송</span></p>
-              <p class="flowline"><span>AI 피드백 서버</span><i>→</i><span>폰 (3초 주기 조회)</span><i>→</i><span>Bluetooth</span><i>→</i><span class="em">글래스 카드 표시 · 음성</span></p>
+              <p class="flowline"><span>글래스 카메라·마이크</span><i aria-hidden="true">→</i><span>Wi-Fi Direct</span><i aria-hidden="true">→</i><span class="em">폰 — 미리보기 · MP4 녹화 · RTMP 서버 전송</span></p>
+              <p class="flowline"><span>AI 피드백 서버</span><i aria-hidden="true">→</i><span>폰 (3초 주기 조회)</span><i aria-hidden="true">→</i><span>Bluetooth</span><i aria-hidden="true">→</i><span class="em">글래스 카드 표시 · 음성</span></p>
               <ul class="more-list">
                 <li>오픈소스의 글래스 연결·Wi-Fi Direct·미리보기 위에 현장용 기능 추가 (피드백 표시·음성, MP4 녹화, 서버 전송, 앱 분리)</li>
                 <li>화면이 꺼져도 피드백 조회·표시·음성·이력 저장이 이어지는 상주 서비스</li>
@@ -206,7 +206,7 @@
               <li><b>보드 환경 구축</b><span>Wi-Fi 드라이버 커널 헤더 기반 직접 빌드, 그래픽 드라이버 오류 원인 확인 후 우회</span></li>
             </ul>
             <p class="chips"><i>C++20</i><i>OpenCV</i><i>YOLO / ONNX</i><i>Linux</i><i>Kotlin</i><i>Camera2</i><i>ExoPlayer</i><i>Deno / Hono</i><i>Docker</i></p>
-            <details class="more"><summary>자세히 보기</summary>
+            <details class="more"><summary>자세히 보기<span class="sr-only"> (골프 영상 · 비전 프로토타입)</span></summary>
               <div class="ts">
                 <div class="ts-card"><b>궤적–영상 어긋남</b><dl><dt>문제</dt><dd>분석 궤적이 영상과 어긋나 표시</dd><dt>해결</dt><dd>렌더링 타임스탬프 기준 동기화</dd></dl></div>
                 <div class="ts-card"><b>보드 원격 화면 멈춤</b><dl><dt>문제</dt><dd>그래픽 드라이버 오류로 원격 화면 멈춤</dd><dt>해결</dt><dd>원인 확인 후 우회, Wi-Fi 드라이버는 커널 헤더로 직접 빌드</dd></dl></div>
@@ -236,14 +236,14 @@
               <li><b>보안 · 운영</b><span>주소창 직접 API 접근 차단, 사용자 이용 로그 분석 기반 기능 개선</span></li>
             </ul>
             <p class="chips"><i>Vue.js</i><i>Ag-Grid</i><i>Spring Boot</i><i>SQL Server</i><i>REST API</i></p>
-            <details class="more"><summary>자세히 보기</summary>
+            <details class="more"><summary>자세히 보기<span class="sr-only"> (PDM 기술자료 조회 및 열람권한 결재 시스템)</span></summary>
               <div class="ts">
                 <div class="ts-card"><b>기술자료 조회 3초+ → 1초</b><dl><dt>문제</dt><dd>10만 건+ 기술자료 조회 응답 3초 이상</dd><dt>원인</dt><dd>여러 요인 복합 — 전체 조회, N+1 쿼리, 인덱스 부재, 화면 렌더링 부담</dd><dt>해결</dt><dd>페이징 적용, 인덱스 추가, 불필요한 join 제거로 쿼리 수정</dd><dt>결과</dt><dd>조회 응답 1초로 단축</dd></dl></div>
                 <div class="ts-card"><b>재상신 시 결재 이력 유실</b><dl><dt>문제</dt><dd>반려 후 재상신하면 기존 결재 이력이 덮어써짐</dd><dt>해결</dt><dd>결재차수(회차) 필드 추가</dd><dt>결과</dt><dd>이전 결재 기록을 보존한 채 새 결재 진행</dd></dl></div>
                 <div class="ts-card"><b>병렬 승인 상태 관리</b><dl><dt>문제</dt><dd>병렬 합의·전원 동의 조건으로 승인 상태 관리 복잡</dd><dt>해결</dt><dd>단일 상태값 대신 승인자별 상태와 전체 결재 상태 분리</dd><dt>결과</dt><dd>모두 승인했을 때만 최종 승인</dd></dl></div>
                 <div class="ts-card"><b>설계변경이력 조회 N+1</b><dl><dt>문제</dt><dd>설계변경이력 조회 시 N+1 쿼리 발생</dd><dt>해결</dt><dd>fetch join 적용</dd><dt>결과</dt><dd>불필요한 쿼리 호출 감소</dd></dl></div>
               </div>
-              <p class="flowline"><span>상신</span><i>→</i><span>합의</span><i>→</i><span class="em">병렬 승인 (A·B·C 전원 동의)</span><i>→</i><span>전체 승인</span><i>→</i><span>배포</span></p>
+              <p class="flowline"><span>상신</span><i aria-hidden="true">→</i><span>합의</span><i aria-hidden="true">→</i><span class="em">병렬 승인 (A·B·C 전원 동의)</span><i aria-hidden="true">→</i><span>전체 승인</span><i aria-hidden="true">→</i><span>배포</span></p>
               <ul class="more-list">
                 <li>결재 프로세스(상신–검토–승인–반려) 로직 및 상태 관리 구조 설계, 반려 후 재상신 시 결재차수로 이전 이력 분리</li>
                 <li>설계변경이력 조회 기능 프론트엔드·백엔드 개발</li>
@@ -264,7 +264,7 @@
 
         <article class="proj proj-first" id="p-jipbojang">
           <div class="proj-meta"><span class="roles"><i>부팀장</i><i>기획 주도</i><i>6인 팀</i></span><span class="period">2025.07 – 2025.08</span></div>
-          <h4>전세사기 위험 리포트 서비스 <small>KB IT's Your Life 최종 프로젝트</small></h4>
+          <h3 class="proj-title">전세사기 위험 리포트 서비스 <small>KB IT's Your Life 최종 프로젝트</small></h3>
           <p class="key">문제를 '정보 부족'이 아닌 '해석의 어려움'으로 재정의 → 매물 나열 기획을 위험 리포트 서비스로 전환</p>
           <ul class="points">
             <li><b>문제 재정의</b><span>실제 사례·등기부등본 구조 분석으로 문제 재정의</span></li>
@@ -272,9 +272,9 @@
             <li><b>결과</b><span>기간 내 완성, 최종 우수 훈련생 선정</span></li>
           </ul>
           <p class="chips"><i>Vue.js</i><i>Spring</i><i>MySQL</i><i>공공데이터 API</i></p>
-          <p class="proj-links"><a href="https://www.figma.com/deck/qDtiFoYqEAoTaUkU9Uczuj" target="_blank" rel="noopener">Figma 발표 자료 ↗</a><a href="https://github.com/Jip-Bojang" target="_blank" rel="noopener">GitHub ↗</a></p>
-          <details class="more"><summary>자세히 보기</summary>
-            <p class="flowline"><span>사용자 입력</span><i>→</i><span>실거래가 · 등기부등본 · 건축물대장 분석</span><i>→</i><span>HUG 보증 조건 계산</span><i>→</i><span class="em">리스크 진단 리포트 발행</span></p>
+          <p class="proj-links"><a href="https://www.figma.com/deck/qDtiFoYqEAoTaUkU9Uczuj" target="_blank" rel="noopener">Figma 발표 자료 <span aria-hidden="true">↗</span><span class="sr-only">(새 창)</span></a><a href="https://github.com/Jip-Bojang" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span><span class="sr-only">(새 창)</span></a></p>
+          <details class="more"><summary>자세히 보기<span class="sr-only"> (전세사기 위험 리포트 서비스)</span></summary>
+            <p class="flowline"><span>사용자 입력</span><i aria-hidden="true">→</i><span>실거래가 · 등기부등본 · 건축물대장 분석</span><i aria-hidden="true">→</i><span>HUG 보증 조건 계산</span><i aria-hidden="true">→</i><span class="em">리스크 진단 리포트 발행</span></p>
             <p class="more-h">리포트 구성 (팀)</p>
             <ul class="more-list">
               <li>전세가율 분석 — 실거래가 대비 보증금</li>
@@ -294,7 +294,7 @@
 
         <article class="proj" id="p-missing-person">
           <div class="proj-meta"><span class="roles"><i>Android 팀장</i><i>공모전 특별상</i></span><span class="period">2024.09 – 2024.12</span></div>
-          <h4>실종자 알림 · 신고 Android 앱 <small>NIA 주관 디지털 사회혁신서비스 공모전</small></h4>
+          <h3 class="proj-title">실종자 알림 · 신고 Android 앱 <small>NIA 주관 디지털 사회혁신서비스 공모전</small></h3>
           <p class="key">위치 갱신 방식 의견 대립 → 데이터 흐름 도식화로 팀 합의 도출, 이중 모드 갱신 적용</p>
           <ul class="points">
             <li><b>이중 모드 갱신</b><span>포그라운드 실시간 / 백그라운드 저빈도 갱신으로 배터리 절약</span></li>
@@ -302,8 +302,8 @@
             <li><b>결과</b><span>오픈플랫폼개발자커뮤니티이사장상(특별상)</span></li>
           </ul>
           <p class="chips"><i>Kotlin</i><i>Android</i><i>MVVM</i><i>Coroutine</i><i>Retrofit</i></p>
-          <p class="proj-links"><a href="https://github.com/digitalsolveup" target="_blank" rel="noopener">GitHub ↗</a></p>
-          <details class="more"><summary>자세히 보기</summary>
+          <p class="proj-links"><a href="https://github.com/digitalsolveup" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span><span class="sr-only">(새 창)</span></a></p>
+          <details class="more"><summary>자세히 보기<span class="sr-only"> (실종자 알림 · 신고 Android 앱)</span></summary>
             <ul class="more-list">
               <li>현위치 기반 실종자 정보 제공 및 즉시 제보 앱</li>
               <li>단일 주기 vs 이중 모드 의견 대립 → 포그라운드·백그라운드 데이터 흐름 직접 도식화·공유로 합의</li>
@@ -359,8 +359,8 @@
       </div>
       <ul class="footer-links">
         <li><a href="mailto:dev.kyumin@gmail.com">dev.kyumin@gmail.com</a></li>
-        <li><a href="https://github.com/dkyuuum" target="_blank" rel="noopener">GitHub ↗</a></li>
-        <li><a href="https://dkyxxxm.tistory.com/" target="_blank" rel="noopener">블로그 ↗</a></li>
+        <li><a href="https://github.com/dkyuuum" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span><span class="sr-only">(새 창)</span></a></li>
+        <li><a href="https://dkyxxxm.tistory.com/" target="_blank" rel="noopener">블로그 <span aria-hidden="true">↗</span><span class="sr-only">(새 창)</span></a></li>
       </ul>
     </div>
   </footer>

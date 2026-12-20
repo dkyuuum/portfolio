@@ -10,7 +10,12 @@ const sections = links.map((a) => document.querySelector(a.getAttribute("href"))
 const io = new IntersectionObserver(
   (entries) => entries.forEach((e) => {
     if (e.isIntersecting) {
-      links.forEach((a) => a.classList.toggle("active", a.getAttribute("href") === "#" + e.target.id));
+      links.forEach((a) => {
+        const on = a.getAttribute("href") === "#" + e.target.id;
+        a.classList.toggle("active", on);
+        if (on) a.setAttribute("aria-current", "location");
+        else a.removeAttribute("aria-current");
+      });
     }
   }),
   { rootMargin: "-30% 0px -60% 0px" }

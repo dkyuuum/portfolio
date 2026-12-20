@@ -2,10 +2,10 @@
   --ink: #191f28;
   --ink-2: #333d4b;
   --sub: #4e5968;
-  --muted: #8b95a1;
+  --muted: #646e7a;
   --line: #e5e8eb;
   --soft: #f2f4f6;
-  --accent: #3182f6;
+  --accent: #1b64da;
   --accent-soft: #e8f3ff;
   --label: 168px;
 }
@@ -96,8 +96,8 @@ b, strong { font-weight: 700; color: var(--ink); }
 .proj-meta { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
 .roles { display: flex; flex-wrap: wrap; gap: 6px; }
 .roles i { font-style: normal; font-size: 12.5px; font-weight: 700; color: var(--accent); background: var(--accent-soft); padding: 3px 9px; border-radius: 6px; }
-.proj h4 { margin-top: 10px; font-size: 22px; font-weight: 800; letter-spacing: -0.035em; line-height: 1.4; }
-.proj h4 small { display: block; margin-top: 2px; font-size: 14px; font-weight: 500; color: var(--muted); letter-spacing: -0.01em; }
+.proj h4, .proj .proj-title { margin-top: 10px; font-size: 22px; font-weight: 800; letter-spacing: -0.035em; line-height: 1.4; }
+.proj h4 small, .proj .proj-title small { display: block; margin-top: 2px; font-size: 14px; font-weight: 500; color: var(--muted); letter-spacing: -0.01em; }
 .key { margin-top: 10px; padding-left: 14px; border-left: 3px solid var(--accent); font-size: 16.5px; font-weight: 600; color: var(--ink-2); line-height: 1.6; letter-spacing: -0.015em; }
 .points { margin-top: 20px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
 .points li { padding: 16px 16px 18px; border: 1px solid var(--line); border-radius: 14px; }
@@ -172,7 +172,7 @@ b, strong { font-weight: 700; color: var(--ink); }
   .org-head { flex-direction: column; gap: 0; }
   .org-head h3 span { display: block; margin: 2px 0 0; }
   .proj-meta { flex-direction: column; align-items: flex-start; gap: 6px; }
-  .proj h4 { font-size: 20px; }
+  .proj h4, .proj .proj-title { font-size: 20px; }
   .skills > div { grid-template-columns: 1fr; gap: 8px; }
   .rows li { grid-template-columns: 1fr; gap: 2px; }
 }
@@ -199,3 +199,6 @@ b, strong { font-weight: 700; color: var(--ink); }
 .ts-card dt { font-size: 12.5px; font-weight: 700; color: var(--muted); line-height: 1.6; }
 .ts-card dd { font-size: 13.5px; color: var(--ink-2); line-height: 1.6; }
 @media print { .ts-card { break-inside: avoid; } }
+
+/* 화면낭독기 전용 텍스트 */
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
